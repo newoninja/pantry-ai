@@ -1,0 +1,527 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		13F08AEA1901F1AB8A4A279E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD21E7C3F291E1E19AA585C /* Theme.swift */; };
+		203CD85009DC56A4CD826DD2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3E3A1E50CF0B4F6B4CD7F55 /* Assets.xcassets */; };
+		2105D6FCBBF940519006EE00 /* FlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E8E2B20AA792B84A5D7D76D /* FlowLayout.swift */; };
+		26F0CBBDCE0CDE90C20CAB3E /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72778A6B46D74658B9380A81 /* HomeView.swift */; };
+		2A82108E1D904F82D0F279FC /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C21215F60E0CBCBC974AD19 /* HomeViewModel.swift */; };
+		337639298B1279D942D890B8 /* UsageTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = C435A34D0A4B402AEF0DD274 /* UsageTracker.swift */; };
+		3970C53D1F9FD6A8A05CBF38 /* PantryAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5936F42F537954EFBFF43A99 /* PantryAIApp.swift */; };
+		3E2353B18512CA70FEE58603 /* IngredientChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E1B3B90074DE8AFA481454C /* IngredientChip.swift */; };
+		40A6E7CE186661C9962431DC /* PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5841B32DBFBCBBE28E9C28EF /* PreferencesView.swift */; };
+		4ECA9B14EE6BA8FF41509728 /* GrokAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28B29F2FC4E1A1EB9B5022F /* GrokAPIService.swift */; };
+		57F2FE93462AD01E495AF791 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D073771CA74A524F86162EA /* LoadingView.swift */; };
+		5A6BC1894FF99A2EA4E848DA /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 649CFCDBC01B49DD7F8DAA9D /* Colors.xcassets */; };
+		5E51CFAFC5ACE3C5CEE5A722 /* SubscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B4B2110DDBCBF08C512044 /* SubscriptionService.swift */; };
+		6A9281AB2D9457651A29B65C /* RecipeGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06BA1EEE267386C998363F80 /* RecipeGenerator.swift */; };
+		7496C8D93B52077DE2649FC4 /* Configuration.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 45B0E1DCA2AEF1146A2A9B1A /* Configuration.storekit */; };
+		94E0B41751A547AC35B94548 /* RecipeOptionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E00A91BE797AD3DD0FFC68 /* RecipeOptionsView.swift */; };
+		A3822E3544CBDD99B4EB1CC8 /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B77BD37F072C5688A13DC20 /* FavoritesView.swift */; };
+		A3B4C5D6E7F8A9B0C1D2E3 /* ScaleRecipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C4D5E6F7A8B9C0D1E2F3 /* ScaleRecipeView.swift */; };
+		A9B0C1D2E3F4A5B6C7D8E9 /* AppearanceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9C0D1E2F3A4B5C6D7E8F9 /* AppearanceManager.swift */; };
+		B0C1D2E3F4A5B6C7D8E9F0 /* SignInWithAppleService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0D1E2F3A4B5C6D7E8F9A0 /* SignInWithAppleService.swift */; };
+		B3955FB551E95F0127BE5682 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38B9AD4BF57C3D1D6E0B903B /* ContentView.swift */; };
+		B5C6D7E8F9A0B1C2D3E4F5 /* SubstitutionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5D6E7F8A9B0C1D2E3F4A5 /* SubstitutionsView.swift */; };
+		B621FD00E7095E8849C0B113 /* UserPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B4ADE2734F92411033F0BCC /* UserPreferences.swift */; };
+		B76AF023592393B9EA358DE7 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35FCC716B85D9B2CD2EEAB4 /* Config.swift */; };
+		C1D2E3F4A5B6C7D8E9F0A1 /* RecipeSharingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E2F3A4B5C6D7E8F9A0B1 /* RecipeSharingService.swift */; };
+		C4D5E6F7A8B9C0D1E2F3A4 /* ShoppingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E5F6A7B8C9D0E1F2A3B4 /* ShoppingListView.swift */; };
+		D6E7F8A9B0C1D2E3F4A5B6 /* RecipeScalingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6F7A8B9C0D1E2F3A4B5C6 /* RecipeScalingService.swift */; };
+		DD3F57E1B1BCD3C2A2B39FB1 /* RecipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7EA9FE0B363235F9E0D963E /* RecipeView.swift */; };
+		DFF1566DC22A5DA682F0992A /* Recipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D44F297F0BF57C413F9F56E /* Recipe.swift */; };
+		E1D2C3B4A5F6E7D8C9B0A1F /* EditRecipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C2B3A4F5E6D7C8B9A0F1 /* EditRecipeView.swift */; };
+		E7F8A9B0C1D2E3F4A5B6C7 /* ShoppingListService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7A8B9C0D1E2F3A4B5C6D7 /* ShoppingListService.swift */; };
+		EACAAC3B4731DAE026270E97 /* RecipeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 005BB420A67F9BC05A858D68 /* RecipeCard.swift */; };
+		EBBD8542D3DD1B35964CF023 /* VisionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BCDCB2D553F0363960CB8C /* VisionService.swift */; };
+		F056705C0744749CF310B8E1 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F8CBFD291CBC17587011495 /* SpeechService.swift */; };
+		F2E3D4C5B6A7F8E9D0C1B2 /* RecipeHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2D3C4B5A6F7E8D9C0B1A2 /* RecipeHistoryView.swift */; };
+		F3DE5EE4A50B2319C73E4235 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94BE73C83843F6A36F41421E /* PaywallView.swift */; };
+		F8A9B0C1D2E3F4A5B6C7D8 /* SubstitutionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8B9C0D1E2F3A4B5C6D7E8 /* SubstitutionService.swift */; };
+		K3C7A8B9D2E4F5A6B7C8D9E0 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E1F /* KeychainService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		005BB420A67F9BC05A858D68 /* RecipeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeCard.swift; sourceTree = "<group>"; };
+		01A1E3C76D39CF6F4BDA5059 /* PantryAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PantryAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		06BA1EEE267386C998363F80 /* RecipeGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeGenerator.swift; sourceTree = "<group>"; };
+		0D073771CA74A524F86162EA /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		0F8CBFD291CBC17587011495 /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		1C21215F60E0CBCBC974AD19 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		2E1B3B90074DE8AFA481454C /* IngredientChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IngredientChip.swift; sourceTree = "<group>"; };
+		38B9AD4BF57C3D1D6E0B903B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		3B4ADE2734F92411033F0BCC /* UserPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPreferences.swift; sourceTree = "<group>"; };
+		45B0E1DCA2AEF1146A2A9B1A /* Configuration.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Configuration.storekit; sourceTree = "<group>"; };
+		4E8E2B20AA792B84A5D7D76D /* FlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowLayout.swift; sourceTree = "<group>"; };
+		5841B32DBFBCBBE28E9C28EF /* PreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesView.swift; sourceTree = "<group>"; };
+		5936F42F537954EFBFF43A99 /* PantryAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantryAIApp.swift; sourceTree = "<group>"; };
+		649CFCDBC01B49DD7F8DAA9D /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
+		72778A6B46D74658B9380A81 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		7B77BD37F072C5688A13DC20 /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		7BD21E7C3F291E1E19AA585C /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		8D44F297F0BF57C413F9F56E /* Recipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recipe.swift; sourceTree = "<group>"; };
+		94BE73C83843F6A36F41421E /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		96BCDCB2D553F0363960CB8C /* VisionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionService.swift; sourceTree = "<group>"; };
+		98B4B2110DDBCBF08C512044 /* SubscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionService.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6A7B8C9D0E1F /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		A1E00A91BE797AD3DD0FFC68 /* RecipeOptionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeOptionsView.swift; sourceTree = "<group>"; };
+		A8B9C0D1E2F3A4B5C6D7E8 /* SubstitutionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubstitutionService.swift; sourceTree = "<group>"; };
+		B3C4D5E6F7A8B9C0D1E2F3 /* ScaleRecipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleRecipeView.swift; sourceTree = "<group>"; };
+		B9C0D1E2F3A4B5C6D7E8F9 /* AppearanceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppearanceManager.swift; sourceTree = "<group>"; };
+		C0D1E2F3A4B5C6D7E8F9A0 /* SignInWithAppleService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInWithAppleService.swift; sourceTree = "<group>"; };
+		C35FCC716B85D9B2CD2EEAB4 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		C3E3A1E50CF0B4F6B4CD7F55 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C435A34D0A4B402AEF0DD274 /* UsageTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageTracker.swift; sourceTree = "<group>"; };
+		C5D6E7F8A9B0C1D2E3F4A5 /* SubstitutionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubstitutionsView.swift; sourceTree = "<group>"; };
+		D1C2B3A4F5E6D7C8B9A0F1 /* EditRecipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditRecipeView.swift; sourceTree = "<group>"; };
+		D1E2F3A4B5C6D7E8F9A0B1 /* RecipeSharingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeSharingService.swift; sourceTree = "<group>"; };
+		D4E5F6A7B8C9D0E1F2A3B4 /* ShoppingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingListView.swift; sourceTree = "<group>"; };
+		E28B29F2FC4E1A1EB9B5022F /* GrokAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokAPIService.swift; sourceTree = "<group>"; };
+		E2D3C4B5A6F7E8D9C0B1A2 /* RecipeHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeHistoryView.swift; sourceTree = "<group>"; };
+		E6F7A8B9C0D1E2F3A4B5C6 /* RecipeScalingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeScalingService.swift; sourceTree = "<group>"; };
+		E7EA9FE0B363235F9E0D963E /* RecipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeView.swift; sourceTree = "<group>"; };
+		F4364DCCABA8239CAC535F88 /* PantryAI.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PantryAI.entitlements; sourceTree = "<group>"; };
+		F7A8B9C0D1E2F3A4B5C6D7 /* ShoppingListService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingListService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		33437506C5B5E8C2226B53AE /* PantryAI */ = {
+			isa = PBXGroup;
+			children = (
+				C35FCC716B85D9B2CD2EEAB4 /* Config.swift */,
+				45B0E1DCA2AEF1146A2A9B1A /* Configuration.storekit */,
+				38B9AD4BF57C3D1D6E0B903B /* ContentView.swift */,
+				F4364DCCABA8239CAC535F88 /* PantryAI.entitlements */,
+				5936F42F537954EFBFF43A99 /* PantryAIApp.swift */,
+				7BD21E7C3F291E1E19AA585C /* Theme.swift */,
+				FAA3EA18DBDB70C1712242A9 /* Models */,
+				40C72B0CC4435F98FDBF8B84 /* Resources */,
+				8DB1CFB57126D61467F5752A /* Services */,
+				82B8E98F1864C0D6D1AF08EB /* ViewModels */,
+				5642222BB4F9E372AB1A4150 /* Views */,
+			);
+			path = PantryAI;
+			sourceTree = "<group>";
+		};
+		40C72B0CC4435F98FDBF8B84 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C3E3A1E50CF0B4F6B4CD7F55 /* Assets.xcassets */,
+				649CFCDBC01B49DD7F8DAA9D /* Colors.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		5642222BB4F9E372AB1A4150 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7B77BD37F072C5688A13DC20 /* FavoritesView.swift */,
+				72778A6B46D74658B9380A81 /* HomeView.swift */,
+				94BE73C83843F6A36F41421E /* PaywallView.swift */,
+				5841B32DBFBCBBE28E9C28EF /* PreferencesView.swift */,
+				A1E00A91BE797AD3DD0FFC68 /* RecipeOptionsView.swift */,
+				E7EA9FE0B363235F9E0D963E /* RecipeView.swift */,
+				D1C2B3A4F5E6D7C8B9A0F1 /* EditRecipeView.swift */,
+				E2D3C4B5A6F7E8D9C0B1A2 /* RecipeHistoryView.swift */,
+				B3C4D5E6F7A8B9C0D1E2F3 /* ScaleRecipeView.swift */,
+				D4E5F6A7B8C9D0E1F2A3B4 /* ShoppingListView.swift */,
+				C5D6E7F8A9B0C1D2E3F4A5 /* SubstitutionsView.swift */,
+				EDDF0EBD40079FECE41B4DCA /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		64246B8C8CB9E89F070DD060 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				01A1E3C76D39CF6F4BDA5059 /* PantryAI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		77A4067EF5C1D4530E88DAF2 = {
+			isa = PBXGroup;
+			children = (
+				33437506C5B5E8C2226B53AE /* PantryAI */,
+				64246B8C8CB9E89F070DD060 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		82B8E98F1864C0D6D1AF08EB /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				1C21215F60E0CBCBC974AD19 /* HomeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		8DB1CFB57126D61467F5752A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E28B29F2FC4E1A1EB9B5022F /* GrokAPIService.swift */,
+				A1B2C3D4E5F6A7B8C9D0E1F /* KeychainService.swift */,
+				06BA1EEE267386C998363F80 /* RecipeGenerator.swift */,
+				E6F7A8B9C0D1E2F3A4B5C6 /* RecipeScalingService.swift */,
+				F7A8B9C0D1E2F3A4B5C6D7 /* ShoppingListService.swift */,
+				0F8CBFD291CBC17587011495 /* SpeechService.swift */,
+				98B4B2110DDBCBF08C512044 /* SubscriptionService.swift */,
+				A8B9C0D1E2F3A4B5C6D7E8 /* SubstitutionService.swift */,
+				96BCDCB2D553F0363960CB8C /* VisionService.swift */,
+				B9C0D1E2F3A4B5C6D7E8F9 /* AppearanceManager.swift */,
+				C0D1E2F3A4B5C6D7E8F9A0 /* SignInWithAppleService.swift */,
+				D1E2F3A4B5C6D7E8F9A0B1 /* RecipeSharingService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		EDDF0EBD40079FECE41B4DCA /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				4E8E2B20AA792B84A5D7D76D /* FlowLayout.swift */,
+				2E1B3B90074DE8AFA481454C /* IngredientChip.swift */,
+				0D073771CA74A524F86162EA /* LoadingView.swift */,
+				005BB420A67F9BC05A858D68 /* RecipeCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		FAA3EA18DBDB70C1712242A9 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8D44F297F0BF57C413F9F56E /* Recipe.swift */,
+				C435A34D0A4B402AEF0DD274 /* UsageTracker.swift */,
+				3B4ADE2734F92411033F0BCC /* UserPreferences.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7EEE68D2E159F0202DE92C8E /* PantryAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0FA63E21B147717BF1C27920 /* Build configuration list for PBXNativeTarget "PantryAI" */;
+			buildPhases = (
+				935A6148A9E3CBB37AE6AF64 /* Sources */,
+				87D85109CD24FE892D68A7E4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PantryAI;
+			packageProductDependencies = (
+			);
+			productName = PantryAI;
+			productReference = 01A1E3C76D39CF6F4BDA5059 /* PantryAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0CA1C6F6939CBAAB8D98AD72 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					7EEE68D2E159F0202DE92C8E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = AD840AB62FFA3B1167F0ABE4 /* Build configuration list for PBXProject "PantryAI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 77A4067EF5C1D4530E88DAF2;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7EEE68D2E159F0202DE92C8E /* PantryAI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		87D85109CD24FE892D68A7E4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				203CD85009DC56A4CD826DD2 /* Assets.xcassets in Resources */,
+				5A6BC1894FF99A2EA4E848DA /* Colors.xcassets in Resources */,
+				7496C8D93B52077DE2649FC4 /* Configuration.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		935A6148A9E3CBB37AE6AF64 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B76AF023592393B9EA358DE7 /* Config.swift in Sources */,
+				B3955FB551E95F0127BE5682 /* ContentView.swift in Sources */,
+				A3822E3544CBDD99B4EB1CC8 /* FavoritesView.swift in Sources */,
+				2105D6FCBBF940519006EE00 /* FlowLayout.swift in Sources */,
+				4ECA9B14EE6BA8FF41509728 /* GrokAPIService.swift in Sources */,
+				26F0CBBDCE0CDE90C20CAB3E /* HomeView.swift in Sources */,
+				2A82108E1D904F82D0F279FC /* HomeViewModel.swift in Sources */,
+				3E2353B18512CA70FEE58603 /* IngredientChip.swift in Sources */,
+				57F2FE93462AD01E495AF791 /* LoadingView.swift in Sources */,
+				3970C53D1F9FD6A8A05CBF38 /* PantryAIApp.swift in Sources */,
+				F3DE5EE4A50B2319C73E4235 /* PaywallView.swift in Sources */,
+				40A6E7CE186661C9962431DC /* PreferencesView.swift in Sources */,
+				DFF1566DC22A5DA682F0992A /* Recipe.swift in Sources */,
+				EACAAC3B4731DAE026270E97 /* RecipeCard.swift in Sources */,
+				6A9281AB2D9457651A29B65C /* RecipeGenerator.swift in Sources */,
+				94E0B41751A547AC35B94548 /* RecipeOptionsView.swift in Sources */,
+				DD3F57E1B1BCD3C2A2B39FB1 /* RecipeView.swift in Sources */,
+				F056705C0744749CF310B8E1 /* SpeechService.swift in Sources */,
+				5E51CFAFC5ACE3C5CEE5A722 /* SubscriptionService.swift in Sources */,
+				13F08AEA1901F1AB8A4A279E /* Theme.swift in Sources */,
+				337639298B1279D942D890B8 /* UsageTracker.swift in Sources */,
+				B621FD00E7095E8849C0B113 /* UserPreferences.swift in Sources */,
+				EBBD8542D3DD1B35964CF023 /* VisionService.swift in Sources */,
+				K3C7A8B9D2E4F5A6B7C8D9E0 /* KeychainService.swift in Sources */,
+				E1D2C3B4A5F6E7D8C9B0A1F /* EditRecipeView.swift in Sources */,
+				F2E3D4C5B6A7F8E9D0C1B2 /* RecipeHistoryView.swift in Sources */,
+				A3B4C5D6E7F8A9B0C1D2E3 /* ScaleRecipeView.swift in Sources */,
+				C4D5E6F7A8B9C0D1E2F3A4 /* ShoppingListView.swift in Sources */,
+				B5C6D7E8F9A0B1C2D3E4F5 /* SubstitutionsView.swift in Sources */,
+				D6E7F8A9B0C1D2E3F4A5B6 /* RecipeScalingService.swift in Sources */,
+				E7F8A9B0C1D2E3F4A5B6C7 /* ShoppingListService.swift in Sources */,
+				F8A9B0C1D2E3F4A5B6C7D8 /* SubstitutionService.swift in Sources */,
+				A9B0C1D2E3F4A5B6C7D8E9 /* AppearanceManager.swift in Sources */,
+				B0C1D2E3F4A5B6C7D8E9F0 /* SignInWithAppleService.swift in Sources */,
+				C1D2E3F4A5B6C7D8E9F0A1 /* RecipeSharingService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1957CE77CBD6390BE0EDF8BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		635FF996368538576A10571E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PantryAI/PantryAI.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8JZWUY8S3X;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_GENERATION_MODE = GeneratedFile;
+				INFOPLIST_KEY_NSCameraUsageDescription = "PantryAI needs camera access to scan ingredients in your fridge or pantry";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "PantryAI needs microphone access for voice input of ingredients";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "PantryAI needs photo library access to analyze images of your ingredients";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "PantryAI uses speech recognition to convert your voice to ingredient text";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.owenspain.pantryai;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		90FA0EF70B10A3205860CD50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PantryAI/PantryAI.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8JZWUY8S3X;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_GENERATION_MODE = GeneratedFile;
+				INFOPLIST_KEY_NSCameraUsageDescription = "PantryAI needs camera access to scan ingredients in your fridge or pantry";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "PantryAI needs microphone access for voice input of ingredients";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "PantryAI needs photo library access to analyze images of your ingredients";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "PantryAI uses speech recognition to convert your voice to ingredient text";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.owenspain.pantryai;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F8515F296AC0769874859F43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0FA63E21B147717BF1C27920 /* Build configuration list for PBXNativeTarget "PantryAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90FA0EF70B10A3205860CD50 /* Debug */,
+				635FF996368538576A10571E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AD840AB62FFA3B1167F0ABE4 /* Build configuration list for PBXProject "PantryAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8515F296AC0769874859F43 /* Debug */,
+				1957CE77CBD6390BE0EDF8BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0CA1C6F6939CBAAB8D98AD72 /* Project object */;
+}
